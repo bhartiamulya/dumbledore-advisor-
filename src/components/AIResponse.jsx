@@ -86,7 +86,7 @@ const AIResponse = ({ response, onSave, isSaved }) => {
       </div>
 
       <div className="prose prose-lg max-w-none flex-1">
-        <p className="text-wisdom-900 leading-relaxed whitespace-pre-wrap text-base">
+        <p className="leading-relaxed whitespace-pre-wrap text-base" style={{ color: '#ffffff' }}>
           {response}
         </p>
       </div>
